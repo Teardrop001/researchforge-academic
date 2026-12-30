@@ -1,0 +1,37 @@
+{
+  "version": "0.1.0",
+  "execution": "Role definitions only; no deployed autonomous LLM agents.",
+  "roles": [
+    {
+      "name": "Lecturer reviewers",
+      "count": 20
+    },
+    {
+      "name": "HOD coordinator",
+      "count": 1
+    },
+    {
+      "name": "Supervisor reviewers",
+      "count": 15
+    },
+    {
+      "name": "Dean-level reviewers",
+      "count": 12
+    },
+    {
+      "name": "Independent reviewers",
+      "count": 10
+    },
+    {
+      "name": "Master review coordinator",
+      "count": 1
+    }
+  ],
+  "principles": [
+    "human accountability",
+    "verified sources",
+    "no fabricated evidence",
+    "no detector evasion",
+    "institution-specific compliance"
+  ]
+}
